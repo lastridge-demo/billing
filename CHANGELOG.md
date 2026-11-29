@@ -2677,3 +2677,4 @@
 - 1.0.2675: feat(tax): add CA region
 - 1.0.2676: chore: tighten net terms validation
 - 1.0.2677: fix(ledger): round at the invoice line, not the total
+- 1.0.2678: feat(tax): add CA region
