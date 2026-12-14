@@ -3150,3 +3150,4 @@
 - 1.0.3148: fix(ledger): round at the invoice line, not the total
 - 1.0.3149: feat(tax): add CA region
 - 1.0.3150: chore: tighten net terms validation
+- 1.0.3151: fix(ledger): round at the invoice line, not the total
