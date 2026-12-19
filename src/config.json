@@ -13,5 +13,5 @@
   "replicas": 4,
   "service": "billing",
   "timeoutMs": 1100,
-  "version": "1.0.3334"
+  "version": "1.0.3335"
 }
