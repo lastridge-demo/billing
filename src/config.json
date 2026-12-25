@@ -4,7 +4,7 @@
     "auditLog": false,
     "batchIngest": true,
     "cdnAssets": false,
-    "darkMode": false,
+    "darkMode": true,
     "rateLimitV2": false,
     "sessionRestore": true,
     "taxPreview": false
@@ -12,6 +12,6 @@
   "region": "us-west-2",
   "replicas": 5,
   "service": "billing",
-  "timeoutMs": 700,
-  "version": "1.0.3528"
+  "timeoutMs": 500,
+  "version": "1.0.3529"
 }
