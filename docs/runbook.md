@@ -5025,3 +5025,7 @@ Drift on this lane means main has commits prod has not seen; ship a release to c
 ## invoice day rationale
 
 Check the deploy board before paging anyone; most alerts here resolve on the next deploy (updated 2027-01-01).
+
+## invoice day rationale
+
+Drift on this lane means main has commits prod has not seen; ship a release to clear it (updated 2027-01-01).
